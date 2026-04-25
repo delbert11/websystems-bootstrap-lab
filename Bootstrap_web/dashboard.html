@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+ 
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">Student Dashboard</a>
+      
+      <div class="d-flex">
+        <a href="login.html" class="btn btn-outline-light">Log Out</a>
+      </div>
+    </div>
+  </nav>
+ 
+  <div class="container mt-4">
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card text-white bg-primary">
+          <div class="card-body">
+          <h5 class="card-title">Subjects Enrolled</h5>
+          <p class="card-text fs-2">6</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-white bg-success">
+          <div class="card-body">
+          <h5 class="card-title">Assignments Done</h5>
+          <p class="card-text fs-2">12</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-white bg-warning">
+          <div class="card-body">
+          <h5 class="card-title">Pending Tasks</h5>
+          <p class="card-text fs-2">3</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="mt-4">
+      <h5>My Subjects</h5>
+      <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+          <tr>
+            <th>Subject</th><th>Instructor</th>
+            <th>Schedule</th><th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+          <td>Web Systems</td><td>Instructor Name</td>
+          <td>MWF 8:00 AM</td><td>Active</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
